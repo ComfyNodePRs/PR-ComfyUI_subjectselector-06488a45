@@ -24,7 +24,7 @@ This node was designed to pair seamlessly with \[`ComfyUI-textsplit`](https://gi
 
 \* ✅ Outputs the contents of the selected file as text
 
-\* ✅ Includes a \*\*“Refresh Subjects”\*\* button to reload the list without restarting ComfyUI
+\* Broken - restart of comfyui needed - Includes a \*\*“Refresh Subjects”\*\* button to reload the list without restarting ComfyUI
 
 \* ✅ Fully compatible with \*\*textsplit\*\* or any node expecting a text input
 
