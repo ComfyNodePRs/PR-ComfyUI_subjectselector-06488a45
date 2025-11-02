@@ -209,14 +209,11 @@ Example `subject1.txt` with the seperator #
 &nbsp;	Subject1, a 38-year-old woman with a heart-shaped face and blue-green eyes, under soft morning light.
 
 
-
-
-
 When selected, this entire text will be output to your connected node (e.g., `textsplit`).
 
-test split will take the first section and feed it into lora high
+test split will take the first section and feed it into lora high (requiers lora loader with input where lora name is)
 
-the section section and feed it into lora low
+the 2nd section will feed  into lora low (requiers lora loader with input where lora name is)
 
 and the last section into the prompt combine workflow.
 
