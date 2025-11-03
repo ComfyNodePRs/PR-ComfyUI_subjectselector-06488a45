@@ -8,6 +8,7 @@
 
 This node was designed to pair seamlessly with \[`ComfyUI-textsplit`](https://github.com/vsaan212/Comfy-ui-textsplit), providing a clean, modular way to feed descriptive text prompts into your generation pipeline.
 
+Sample workflow and flow image in textsplit
 
 
 ---
